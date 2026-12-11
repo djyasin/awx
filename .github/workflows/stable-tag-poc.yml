@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   pull_request:
     paths:
-      - 'openapi.yaml'
+      - 'README.md'
 
 permissions:
   contents: read
@@ -20,4 +20,5 @@ jobs:
     uses: djyasin/actions/.github/workflows/openapi-changelog-fragment.yml@stable
     with:
       spec-paths: "openapi.yaml"
+      # (no spec on this stale fork; enforcement steps will no-op — observability is the point
       fragment-dir: "api_changelog/fragments"
