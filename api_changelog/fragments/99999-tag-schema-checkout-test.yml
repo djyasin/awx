@@ -1,0 +1,9 @@
+---
+title: Test fragment for api-contract-stable schema checkout
+type:
+  - changed
+breaking: false
+summary: >-
+  Test-only fragment used to verify that the changelog fragment workflow, consumed
+  through the api-contract-stable tag, checks out and validates against the schema
+  in ansible/actions. Not for merge.
